@@ -1,7 +1,7 @@
 简 Tab - 帮助中心
 =======
 如果在使用过程中遇到了问题，请浏览：
-- [入门指南](https://github.com/Kenshin/simptab/wiki/%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97%EF%BC%88-%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95-%EF%BC%89)
+- [功能一览](功能一览)
 - [离线安装](https://github.com/Kenshin/simptab/wiki/离线安装)
 - [常见问题](https://github.com/Kenshin/simptab/wiki/常见问题)
 - [关于 简 - Tab](https://github.com/Kenshin/simptab/wiki/关于)
