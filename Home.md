@@ -4,7 +4,6 @@
 - [功能一览](功能一览)
 - [离线安装](https://github.com/Kenshin/simptab/wiki/离线安装)
 - [常见问题](https://github.com/Kenshin/simptab/wiki/常见问题)
-- [关于 简 - Tab](https://github.com/Kenshin/simptab/wiki/关于)
 
 如果有关于 `简 Tab` 的任何建议，请告诉我：
 - [邮件](kenshin@ksria.com)
