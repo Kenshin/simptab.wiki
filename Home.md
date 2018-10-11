@@ -2,11 +2,13 @@
 =======
 如果在使用过程中遇到了问题，请浏览：
 - [功能一览](功能一览)
-- [离线安装](https://github.com/Kenshin/simptab/wiki/离线安装)
+
 - [常见问题](https://github.com/Kenshin/simptab/wiki/常见问题)
 
 如果有关于 `简 Tab` 的任何建议，请告诉我：
 - [邮件](kenshin@ksria.com)
+
 - [微博](http://weibo.com/23784148)
+
 - 提交问题到 [Github issues](https://github.com/Kenshin/simptab/issues/new)
 - 如果你有 `Github` 账户的话，也可以 [Gitter Chat](https://gitter.im/kenshin/simptab?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
