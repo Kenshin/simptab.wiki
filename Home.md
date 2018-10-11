@@ -9,8 +9,5 @@
 如果有关于 `简 Tab` 的任何建议，请告诉我：
 - [邮件](kenshin@ksria.com)
 - [微博](http://weibo.com/23784148)
-- 提交问题到 [Github ](https://github.com/Kenshin/simptab/issues/new)
-- 提交问题到 [Webstore ](https://chrome.google.com/webstore/detail/simptab-new-tab/kbgmbmkhepchmmcnbdbclpkpegbgikjc/support)
-- [简聊](https://guest.jianliao.com/rooms/76dce8b01v) `无需注册` 
-- [Slack for SimpTab ](https://simptab-crx.slack.com/) `需要注册` 
+- 提交问题到 [Github issues](https://github.com/Kenshin/simptab/issues/new)
 - 如果你有 `Github` 账户的话，也可以 [Gitter Chat](https://gitter.im/kenshin/simptab?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
